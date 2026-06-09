@@ -1,0 +1,279 @@
+/* =========================================
+   GLOBAL INVOICE
+========================================= */
+
+.invoice-container {
+  padding: 40px 20px;
+  background: #f5f7fa;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.invoice-inner {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+
+  border-radius: 16px;
+  padding: 35px;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.05),
+    0 20px 50px rgba(0,0,0,0.06);
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.invoice-header {
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 20px;
+}
+
+.invoice-header-1 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.invoice-header .invoice-numb {
+  text-align: right;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.invoice-logo {
+  width: 180px;
+  height: auto;
+}
+
+.invoice-logo img {
+  width: 100%;
+  object-fit: contain;
+}
+
+
+/* =========================================
+   TOP SECTION
+========================================= */
+
+.invoice-top {
+  padding: 25px 0;
+}
+
+.invoice-top-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.invoice-title-1 {
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.invoice-addr-1 {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+.invoice-number .invoice-addr-1,
+.invoice-number .invoice-from-1 {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+
+/* =========================================
+   TABLE (MODERN)
+========================================= */
+
+.invoice-center {
+  margin-top: 25px;
+}
+
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* HEADER */
+
+.invoice-table th {
+  background: #f9fafb;
+  padding: 14px;
+  font-size: 13px;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ROW */
+
+.invoice-table td {
+  padding: 14px;
+  font-size: 14px;
+  color: #111827;
+  border-top: 1px solid #f1f1f1;
+}
+
+/* ALIGNMENT */
+
+.text-center {
+  text-align: center;
+}
+
+.text-right,
+.text-end {
+  text-align: right;
+}
+
+
+/* =========================================
+   TOTAL SECTION
+========================================= */
+
+.invoice-bottom {
+  margin-top: 35px;
+}
+
+/* NOTES */
+
+.important-notes-list-1 {
+  padding-left: 18px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.important-notes-list-1 li {
+  margin-bottom: 8px;
+}
+
+
+/* =========================================
+   BUTTONS (PREMIUM)
+========================================= */
+
+.invoice-btn-section {
+  margin-top: 35px;
+  text-align: center;
+}
+
+.invoice-btn-section .btn {
+  font-size: 14px;
+  padding: 10px 18px;
+  border-radius: 8px;
+
+  border: none;
+  cursor: pointer;
+
+  margin: 5px;
+  transition: all 0.25s ease;
+}
+
+/* PRIMARY */
+
+.btn-custom {
+  background: linear-gradient(135deg, #008037, #00a84f);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0,128,55,0.3);
+}
+
+.btn-custom:hover {
+  transform: translateY(-2px);
+}
+
+/* PRINT */
+
+.btn-print {
+  background: #111827;
+  color: #fff;
+}
+
+.btn-print:hover {
+  background: #000;
+}
+
+/* DOWNLOAD */
+
+.btn-download {
+  background: #f59e0b;
+  color: #fff;
+}
+
+.btn-download:hover {
+  background: #d97706;
+}
+
+
+/* =========================================
+   SOCIAL ICONS
+========================================= */
+
+.mobile-social-icon {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.mobile-social-icon a img {
+  width: 22px;
+  opacity: 0.8;
+  transition: 0.2s;
+}
+
+.mobile-social-icon a img:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   UTILITIES
+========================================= */
+
+.text-13 {
+  font-size: 13px;
+}
+
+.print-hide {
+  display: none;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .invoice-inner {
+    padding: 20px;
+  }
+
+  .invoice-top-row {
+    flex-direction: column;
+  }
+
+  .invoice-btn-section .btn {
+    width: 100%;
+  }
+
+  .invoice-table th,
+  .invoice-table td {
+    font-size: 12px;
+    padding: 10px;
+  }
+}

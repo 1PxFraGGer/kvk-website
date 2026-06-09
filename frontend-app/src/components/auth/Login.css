@@ -1,0 +1,224 @@
+/* =========================================
+   PREMIUM LOGIN / SIGNUP
+========================================= */
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(to right, #f9fafb, #eef2f7);
+  padding: 20px;
+}
+
+
+/* FORM CARD */
+
+.login-form {
+  width: 100%;
+  max-width: 420px;
+
+  background: #ffffff;
+  padding: 35px 30px;
+
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+
+/* TITLE */
+
+.login-form h1,
+.login-form h2 {
+  text-align: center;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+
+/* ICON */
+
+.login-icon {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.login-icon img {
+  width: 90px;
+  height: 90px;
+
+  border-radius: 50%;
+  padding: 10px;
+
+  background: #f3f4f6; /* soft gray */
+  border: 2px solid #e5e7eb;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  object-fit: contain;
+}
+
+
+/* =========================================
+   INPUT FIELDS
+========================================= */
+
+.txtb,
+.text-pass {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.txtb label,
+.text-pass label {
+  font-size: 13px;
+  color: #555;
+  font-weight: 500;
+}
+
+.txtb input,
+.txtb-pass input {
+  width: 100%;
+  padding: 10px 12px;
+
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+
+  font-size: 14px;
+  outline: none;
+
+  transition: all 0.2s ease;
+}
+
+.txtb input:focus,
+.txtb-pass input:focus {
+  border-color: #008037;
+  box-shadow: 0 0 0 3px rgba(0,128,55,0.08);
+}
+
+
+/* PASSWORD */
+
+.txtb-pass {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.toggle-pass {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+}
+
+.toggle-pass img {
+  width: 18px;
+  height: 18px;
+}
+
+
+/* =========================================
+   FORGOT PASSWORD
+========================================= */
+
+.forgot-password {
+  text-align: right;
+}
+
+.forgot-password a {
+  font-size: 13px;
+  color: #008037;
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.logbtn {
+  width: 100%;
+  padding: 12px;
+
+  background: #008037;
+  color: #fff;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.logbtn:hover {
+  background: #00662c;
+  transform: translateY(-1px);
+}
+
+
+/* =========================================
+   LINKS
+========================================= */
+
+.login-form p {
+  text-align: center;
+  font-size: 13px;
+}
+
+.login-form p a {
+  color: #008037;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.login-form p a:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================================
+   ERROR / SUCCESS
+========================================= */
+
+.login-form .error {
+  color: #e11d48;
+  font-size: 13px;
+  text-align: center;
+}
+
+.login-form .success {
+  color: #16a34a;
+  font-size: 13px;
+  text-align: center;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .login-form {
+    padding: 25px 20px;
+  }
+
+  .login-icon img {
+    width: 65px;
+    height: 65px;
+  }
+}

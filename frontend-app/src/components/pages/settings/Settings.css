@@ -1,0 +1,242 @@
+/* =========================
+   PAGE WRAPPER
+========================= */
+.settings-content {
+  padding: 100px 20px 60px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.settings-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+.settings-row {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* =========================
+   SIDEBAR (MENU)
+========================= */
+.dashboard-menu {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 100px;
+}
+
+/* menu item */
+.dashboard-item {
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+/* links */
+.dashboard-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #6b7280;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.dashboard-link:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+/* active */
+.dashboard-link.active {
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(99,102,241,0.3);
+}
+
+/* =========================
+   CONTENT AREA
+========================= */
+.dashboard-content {
+  width: 100%;
+}
+
+/* =========================
+   CARD
+========================= */
+.settings-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+/* header */
+.settings-card-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #eee;
+  background: #f9fafb;
+}
+
+.settings-card-header h3,
+.settings-card-header h5 {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* body */
+.settings-card-body {
+  padding: 20px;
+}
+
+.settings-card-body p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* =========================
+   ADDRESS CARDS
+========================= */
+.settings-address-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.settings-card address {
+  margin: 10px 0;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* =========================
+   TABLE (ORDERS)
+========================= */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  text-align: left;
+  padding: 12px;
+  background: #f3f4f6;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.table tr:hover {
+  background: #f9fafb;
+}
+
+/* =========================
+   FORM (MODERN)
+========================= */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.settings-card-body input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  outline: none;
+  transition: 0.2s;
+}
+
+.settings-card-body input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99,102,241,0.2);
+}
+
+/* =========================
+   TRACK FORM
+========================= */
+.contact-form-input-style label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.contact-form-input-style input {
+  margin-top: 6px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn-small {
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: #6366f1;
+  color: #fff;
+  font-size: 13px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-small:hover {
+  background: #4f46e5;
+}
+
+/* submit */
+.submit {
+  margin-top: 10px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 992px) {
+  .settings-row {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-menu {
+    position: relative;
+    top: 0;
+  }
+
+  .settings-address-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .settings-content {
+    padding: 60px 12px;
+  }
+}

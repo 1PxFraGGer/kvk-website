@@ -1,0 +1,218 @@
+/* =========================
+   WRAPPER
+========================= */
+.wishlist-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 20px 40px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+.wishlist-empty {
+  text-align: center;
+  margin-top: 120px;
+  font-size: 18px;
+  color: #6b7280;
+}
+
+/* =========================
+   HEADER
+========================= */
+.wishlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.wishlist-header h1 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* =========================
+   BUTTONS (SAAS)
+========================= */
+.checkout-btn {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  color: #fff;
+
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  box-shadow: 0 8px 20px rgba(99,102,241,0.35);
+
+  transition: all 0.25s ease;
+}
+
+.checkout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(99,102,241,0.45);
+}
+
+.checkout-btn:active {
+  transform: scale(0.96);
+}
+
+/* ACTION BUTTONS */
+.wishlist-action-btn {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: none;
+  background: #22c55e;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.wishlist-action-btn:hover {
+  background: #16a34a;
+}
+
+.wishlist-remove-btn {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: none;
+  background: #ef4444;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.wishlist-remove-btn:hover {
+  background: #dc2626;
+}
+
+/* =========================
+   TABLE (MODERN CARD STYLE)
+========================= */
+.table-wishlist {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 12px; /* 🔥 spacing between rows */
+}
+
+/* HEAD */
+.table-wishlist thead th {
+  text-align: left;
+  font-size: 13px;
+  color: #6b7280;
+  padding: 10px 14px;
+}
+
+/* ROW */
+.table-wishlist tbody tr {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+  transition: 0.25s;
+}
+
+.table-wishlist tbody tr:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(0,0,0,0.12);
+}
+
+/* CELLS */
+.table-wishlist td {
+  padding: 16px 14px;
+  font-size: 14px;
+  border: none;
+}
+
+/* PRODUCT NAME */
+.table-wishlist td:first-child {
+  font-weight: 600;
+}
+
+/* PRICE */
+.table-wishlist td:nth-child(2) {
+  font-weight: 700;
+  color: #6366f1;
+}
+
+/* STOCK */
+.in-stock {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.out-stock {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* =========================
+   IMAGE BOX
+========================= */
+.img-box {
+  width: 70px;
+  height: 70px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.25s;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 6px;
+}
+
+.img-box:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   FOOTER BUTTON
+========================= */
+.wishlist-container > .checkout-btn {
+  margin-top: 24px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+  .wishlist-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .table-wishlist {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .wishlist-container {
+    padding: 60px 12px;
+  }
+
+  .checkout-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,69 @@
+/* =========================================
+   PREMIUM TOAST NOTIFICATION
+========================================= */
+
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+
+  min-width: 260px;
+  max-width: 320px;
+
+  padding: 14px 16px;
+  border-radius: 10px;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #fff;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+
+  animation: slideIn 0.3s ease, fadeOut 0.4s ease 1.2s forwards;
+  z-index: 9999;
+}
+
+
+/* =========================================
+   TYPES
+========================================= */
+
+.notification.success {
+  background: #008037;
+}
+
+.notification.error {
+  background: #e11d48;
+}
+
+.notification.info {
+  background: #2563eb;
+}
+
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+}

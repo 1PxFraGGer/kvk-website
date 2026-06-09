@@ -1,0 +1,137 @@
+/* =========================================
+   PREMIUM TOPBAR (MODERN CLEAN)
+========================================= */
+
+.topbar {
+  width: 100%;
+  background: linear-gradient(to right, #b89b72, #a7865b);
+  color: #ffffff;
+  font-size: 13px;
+}
+
+/* CONTAINER */
+
+.topbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+/* =========================================
+   LEFT + CENTER
+========================================= */
+
+.topbar-left,
+.topbar-center {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+/* subtle divider between left & center */
+.topbar-center {
+  position: relative;
+  padding-left: 20px;
+}
+
+.topbar-center::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  height: 14px;
+  width: 1px;
+  background: rgba(255,255,255,0.4);
+}
+
+
+/* =========================================
+   RIGHT SIDE
+========================================= */
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+/* ITEM */
+
+.topbar-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+
+  transition: all 0.25s ease;
+  position: relative;
+}
+
+/* ICON */
+.topbar-item i {
+  font-size: 13px;
+}
+
+/* HOVER EFFECT */
+.topbar-item:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+
+/* =========================================
+   TEXT FIX
+========================================= */
+
+.topbar-left span,
+.topbar-center span,
+.topbar-item span {
+  display: inline-block;
+  line-height: 1;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+/* TABLET */
+@media (max-width: 992px) {
+
+  .topbar-center {
+    display: none; /* cleaner */
+  }
+
+  .topbar-container {
+    justify-content: space-between;
+  }
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .topbar-container {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+  }
+
+  .topbar-left {
+    justify-content: center;
+  }
+
+  .topbar-right {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+}
